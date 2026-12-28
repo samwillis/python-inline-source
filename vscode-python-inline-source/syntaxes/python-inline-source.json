@@ -7,7 +7,7 @@
     "patterns": [
         {
             "contentName": "meta.embedded.inline.markdown",
-            "begin": "(:) ((((\\w+)(\\.))?(markdown|md))|((\")(markdown|md)(\"))|((')(markdown|md)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(markdown|md))|((\")(markdown|md)(\"))|((')(markdown|md)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -63,7 +63,7 @@
         },
         {
             "contentName": "meta.embedded.inline.html",
-            "begin": "(:) ((((\\w+)(\\.))?(html))|((\")(html)(\"))|((')(html)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(html))|((\")(html)(\"))|((')(html)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -119,7 +119,7 @@
         },
         {
             "contentName": "meta.embedded.inline.django_html",
-            "begin": "(:) ((((\\w+)(\\.))?(django_html|django))|((\")(django_html|django)(\"))|((')(django_html|django)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(django_html|django))|((\")(django_html|django)(\"))|((')(django_html|django)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -175,7 +175,7 @@
         },
         {
             "contentName": "meta.embedded.inline.django_txt",
-            "begin": "(:) ((((\\w+)(\\.))?(django_txt))|((\")(django_txt)(\"))|((')(django_txt)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(django_txt))|((\")(django_txt)(\"))|((')(django_txt)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -231,7 +231,7 @@
         },
         {
             "contentName": "meta.embedded.inline.jinja",
-            "begin": "(:) ((((\\w+)(\\.))?(jinja))|((\")(jinja)(\"))|((')(jinja)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(jinja))|((\")(jinja)(\"))|((')(jinja)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -287,7 +287,7 @@
         },
         {
             "contentName": "meta.embedded.inline.jinja_html",
-            "begin": "(:) ((((\\w+)(\\.))?(jinja_html))|((\")(jinja_html)(\"))|((')(jinja_html)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(jinja_html))|((\")(jinja_html)(\"))|((')(jinja_html)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -343,7 +343,7 @@
         },
         {
             "contentName": "meta.embedded.inline.css",
-            "begin": "(:) ((((\\w+)(\\.))?(css|style|styles))|((\")(css|style|styles)(\"))|((')(css|style|styles)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(css|style|styles))|((\")(css|style|styles)(\"))|((')(css|style|styles)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -399,7 +399,7 @@
         },
         {
             "contentName": "meta.embedded.inline.scss",
-            "begin": "(:) ((((\\w+)(\\.))?(scss))|((\")(scss)(\"))|((')(scss)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(scss))|((\")(scss)(\"))|((')(scss)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -455,7 +455,7 @@
         },
         {
             "contentName": "meta.embedded.inline.less",
-            "begin": "(:) ((((\\w+)(\\.))?(less))|((\")(less)(\"))|((')(less)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(less))|((\")(less)(\"))|((')(less)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -511,7 +511,7 @@
         },
         {
             "contentName": "meta.embedded.inline.sass",
-            "begin": "(:) ((((\\w+)(\\.))?(sass))|((\")(sass)(\"))|((')(sass)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(sass))|((\")(sass)(\"))|((')(sass)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -567,7 +567,7 @@
         },
         {
             "contentName": "meta.embedded.inline.stylus",
-            "begin": "(:) ((((\\w+)(\\.))?(stylus))|((\")(stylus)(\"))|((')(stylus)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(stylus))|((\")(stylus)(\"))|((')(stylus)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -623,7 +623,7 @@
         },
         {
             "contentName": "meta.embedded.inline.js",
-            "begin": "(:) ((((\\w+)(\\.))?(javascript|js))|((\")(javascript|js)(\"))|((')(javascript|js)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(javascript|js))|((\")(javascript|js)(\"))|((')(javascript|js)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -679,7 +679,7 @@
         },
         {
             "contentName": "meta.embedded.inline.jsx",
-            "begin": "(:) ((((\\w+)(\\.))?(javascriptreact|react|jsx))|((\")(javascriptreact|react|jsx)(\"))|((')(javascriptreact|react|jsx)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(javascriptreact|react|jsx))|((\")(javascriptreact|react|jsx)(\"))|((')(javascriptreact|react|jsx)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -735,7 +735,7 @@
         },
         {
             "contentName": "meta.embedded.inline.ts",
-            "begin": "(:) ((((\\w+)(\\.))?(typescript|ts))|((\")(typescript|ts)(\"))|((')(typescript|ts)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(typescript|ts))|((\")(typescript|ts)(\"))|((')(typescript|ts)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -791,7 +791,7 @@
         },
         {
             "contentName": "meta.embedded.inline.tsx",
-            "begin": "(:) ((((\\w+)(\\.))?(typescriptreact|tsx))|((\")(typescriptreact|tsx)(\"))|((')(typescriptreact|tsx)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(typescriptreact|tsx))|((\")(typescriptreact|tsx)(\"))|((')(typescriptreact|tsx)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -847,7 +847,7 @@
         },
         {
             "contentName": "meta.embedded.inline.coffeescript",
-            "begin": "(:) ((((\\w+)(\\.))?(coffeescript|coffee))|((\")(coffeescript|coffee)(\"))|((')(coffeescript|coffee)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(coffeescript|coffee))|((\")(coffeescript|coffee)(\"))|((')(coffeescript|coffee)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -903,7 +903,7 @@
         },
         {
             "contentName": "meta.embedded.inline.sql",
-            "begin": "(:) ((((\\w+)(\\.))?(sql))|((\")(sql)(\"))|((')(sql)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(sql))|((\")(sql)(\"))|((')(sql)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -959,7 +959,7 @@
         },
         {
             "contentName": "meta.embedded.inline.json",
-            "begin": "(:) ((((\\w+)(\\.))?(json))|((\")(json)(\"))|((')(json)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(json))|((\")(json)(\"))|((')(json)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -1015,7 +1015,7 @@
         },
         {
             "contentName": "meta.embedded.inline.yaml",
-            "begin": "(:) ((((\\w+)(\\.))?(yaml))|((\")(yaml)(\"))|((')(yaml)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(yaml))|((\")(yaml)(\"))|((')(yaml)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -1071,7 +1071,7 @@
         },
         {
             "contentName": "meta.embedded.inline.graphql",
-            "begin": "(:) ((((\\w+)(\\.))?(graphql))|((\")(graphql)(\"))|((')(graphql)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(graphql))|((\")(graphql)(\"))|((')(graphql)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -1127,7 +1127,7 @@
         },
         {
             "contentName": "meta.embedded.inline.xml",
-            "begin": "(:) ((((\\w+)(\\.))?(xml))|((\")(xml)(\"))|((')(xml)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(xml))|((\")(xml)(\"))|((')(xml)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
@@ -1183,7 +1183,7 @@
         },
         {
             "contentName": "meta.embedded.inline.python",
-            "begin": "(:) ((((\\w+)(\\.))?(python))|((\")(python)(\"))|((')(python)('))) (=) ([bBrRuU]?f?)(\"{3})",
+            "begin": "(:)[ \\t]*((((\\w+)(\\.))?(python))|((\")(python)(\"))|((')(python)(')))[ \\t]*(=)[ \\t]*([bBrRuU]?f?)(\"{3})",
             "beginCaptures": {
                 "1": {
                     "name": "punctuation.separator.colon.python"
